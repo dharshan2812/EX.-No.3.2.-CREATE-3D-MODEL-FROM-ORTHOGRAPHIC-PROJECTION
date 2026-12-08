@@ -1,5 +1,5 @@
 # EX No.3.2. CREATE 3D MODEL FROM ORTHOGRAPHIC PROJECTION
-## DATE:
+## DATE:15-11-2026
 ## AIM:
 To create a 3D model from given orthographic projection.
 
@@ -10,38 +10,69 @@ To create a 3D model from given orthographic projection.
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
+1. I launched Autodesk Fusion 360 and started a new design. I 
+switched to the Front view (XY plane) and clicked Create Sketch. 
+ 
+2. I added horizontal and vertical construction lines through the 
+origin. Using the Centre Point Arc tool, I drew an arc of 110 mm 
+radius centred at the origin, and then closed the profile with a 
+220 mm horizontal line along the bottom.
+   
+3. In the same sketch, I drew a rectangle 120 mm wide and 60 mm 
+high at the centre, with its bottom edge sitting on the horizontal 
+line. I dimensioned it with the Sketch Dimension tool and then 
+finished the sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198823371-bacc7928-28aa-45dd-a652-8833f95e3ea9.png)
+4. I used Extrude and selected the outer arc profile, leaving out the 
+rectangle. I set the distance to 150 mm with the Symmetric 
+direction and confirmed it.
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+5. I used Extrude again, this time with the operation set to Cut. I 
+selected the central 120 mm × 60 mm rectangle, set the extent 
+to Through All, and confirmed the cut through the 150 mm thick 
+body.
+<img width="522" height="512" alt="image" src="https://github.com/user-attachments/assets/6cc64896-8e22-43ad-9567-d13dfaaaf828" />
 
-![image](https://user-images.githubusercontent.com/113594316/198823384-c72c4c0f-9650-48db-b7da-697a0f22886b.png)
+6. I switched to the Top view (XZ plane) and started a new sketch. 
+In it, I drew a horizontal centreline through the origin.
 
-5.	Use inspect feature to measure the dimensions of sketch.
+7. I marked points 150 mm to the left and right of the centre. At 
+each point, I drew a Ø40 mm circle and a concentric circle of 60 
+mm radius.
 
-![image](https://user-images.githubusercontent.com/113594316/198823390-0832a221-257e-439f-99b4-1a8beca74b56.png)
+8. I joined the outer circles with lines along their top and bottom 
+edges to form a slot-shaped outline. After trimming the extra 
+segments, I finished the sketch.
+<img width="750" height="827" alt="image" src="https://github.com/user-attachments/assets/782059b6-142e-4bcb-bedf-0c7366388d05" />
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+9. I used Extrude and selected the slot-shaped region, keeping the 
+Ø40 mm holes open. I set the distance to 30 mm, chose Join, 
+and confirmed to create the base tabs.
+<img width="781" height="611" alt="image" src="https://github.com/user-attachments/assets/553f20dc-8824-44f6-8cd4-ddabe3d447ef" />
 
-![image](https://user-images.githubusercontent.com/113594316/198823401-1b79c82e-7665-4874-8135-52cbce3bb50d.png)
+10. I started a sketch on the top face of the arch (or on the Top 
+view, XZ plane) and drew a centred Ø20 mm circle with the 
+Center Diameter Circle tool. Then I finished the sketch.
+<img width="778" height="203" alt="image" src="https://github.com/user-attachments/assets/4c24f76e-04cf-44b3-97fe-89ae15ae3a92" />
 
-7.	Use extrude option to convert 3D model from sketch
+11. I used Extrude with the Cut operation to make the Ø20 mm 
+hole through the top of the arch.
 
-![image](https://user-images.githubusercontent.com/113594316/198823408-d3d678f1-2247-41a2-abdd-b9a8918daef8.png)
+12. I verified the dimensions: 300 mm centre distance, 420 mm 
+overall length, Ø40 mm and Ø20 mm holes, R60 and R110, a 
+120 mm × 60 mm opening, 30 mm base thickness, 150 mm 
+width, and 110 mm height. Then I saved the model with the 
+required file name.
 
-
-8.	After finishing the model convert to drawing sheet per  ISO standard.
-
-![image](https://user-images.githubusercontent.com/113594316/198823415-9d0a9454-b197-44bf-b90f-179c75602500.png)
+13. In the Drawing workspace, I created an ISO-standard drawing 
+with the Front, Top, Right, and Isometric views. I added the 
+dimensions, reviewed all the views, and saved the drawing.
 
 ## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198823540-38a1b79a-1f68-4876-add9-adf59b98b386.png)
+<img width="781" height="535" alt="image" src="https://github.com/user-attachments/assets/13c6d466-71ce-4a94-b121-45bdf2c9afaf" />
 
 ## OUTPUT:
+<img width="772" height="525" alt="image" src="https://github.com/user-attachments/assets/b77cb2f5-7f33-4ba5-836b-0f215f004b68" />
 
 ## RESULT:
 Thus, 3D model is created from orthographic projection.
